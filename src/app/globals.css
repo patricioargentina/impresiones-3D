@@ -12,6 +12,11 @@
   --acento-suave: #e4eedd;
   --aviso: #94591f;
   --aviso-suave: #f6e9d8;
+  --logo-claro: #8cc47a;
+  --logo-medio: #3f6f34;
+  --logo-oscuro: #2b4f24;
+  --logo-linea: #f6f5f1;
+  --logo-ojo: #f6f5f1;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -25,6 +30,11 @@
     --acento-suave: #24331f;
     --aviso: #e6ad6e;
     --aviso-suave: #3a2a19;
+    --logo-claro: #b5e0a5;
+    --logo-medio: #6fae5c;
+    --logo-oscuro: #4a8a3c;
+    --logo-linea: #141513;
+    --logo-ojo: #141513;
     color-scheme: dark;
   }
 }
