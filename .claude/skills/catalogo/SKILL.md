@@ -64,7 +64,7 @@ Los medios de pago son una maqueta: borrá los que el dueño no use. Si cambian,
 
 ### Fotos
 - **Trabajos realizados**: guardá la foto en `public/trabajos/` con nombre simple (`maceta-vivero.jpg`) y sumá `{ foto: "/trabajos/maceta-vivero.jpg", titulo: "..." }` a `TRABAJOS`.
-- **Fotos de productos**: todavía no existe el campo. La primera vez, agregá un campo opcional `foto?: string` al tipo `Producto`, guardá las fotos en `public/productos/` y hacé que `ProductoArte` muestre la foto cuando exista (y el ícono si no). Después, cada foto nueva es solo sumar `foto` al producto.
+- **Fotos de productos**: guardá la foto en `public/productos/` con el slug como nombre (`maceta-espiral.jpg`) y poné `foto: "/productos/maceta-espiral.jpg"` en el producto. Sin `foto`, la tarjeta muestra el ícono. Las fotos actuales son **renders 3D de ejemplo**: cuando el dueño mande la real, reemplazá el archivo.
 - Las fotos llegan del dueño como archivos subidos al chat. Si son muy pesadas (más de 500 KB), achicálas a 1200 px de ancho antes de guardarlas.
 
 ## Antes de subir: revisar

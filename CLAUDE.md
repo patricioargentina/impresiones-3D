@@ -15,7 +15,7 @@ usá la skill `catalogo` (`.claude/skills/catalogo/SKILL.md`).
 - WhatsApp: 385 572-0545 (`5493855720545`)
 - Instagram: @elcositoimpresiones3d
 - Medios de pago y respuestas de envíos: **maqueta**, el dueño todavía no confirmó los reales.
-- Los 23 productos son **de ejemplo**: el dueño todavía no pasó los suyos.
+- Los 23 productos son **de ejemplo**: el dueño todavía no pasó los suyos. Sus fotos (`public/productos/`) son renders 3D de ejemplo, no fotos reales.
 
 ## Proyecto
 
