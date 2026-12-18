@@ -5,7 +5,7 @@ import { COLORES, PRODUCTOS, formatoPrecio, productoPorSlug, segmentoPorId } fro
 import { ProductoArte } from "@/components/ProductoArte";
 import { ProductoCard } from "@/components/ProductoCard";
 import { Disponibilidad } from "@/components/Disponibilidad";
-import { linkWhatsApp } from "@/config";
+import { NEGOCIO, linkWhatsApp } from "@/config";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -23,7 +23,7 @@ export default async function PaginaProducto({ params }: Props) {
   if (!p) notFound();
   const seg = segmentoPorId(p.segmento)!;
   const relacionados = PRODUCTOS.filter((x) => x.segmento === p.segmento && x.slug !== p.slug).slice(0, 4);
-  const mensaje = `Hola EyP! Me interesa "${p.nombre}" (${formatoPrecio(p.precio)}). ¿Me pasan más info?`;
+  const mensaje = `Hola ${NEGOCIO.nombre}! Me interesa "${p.nombre}" (${formatoPrecio(p.precio)}). ¿Me pasan más info?`;
 
   const ficha: [string, string][] = [
     ["Material", p.material],

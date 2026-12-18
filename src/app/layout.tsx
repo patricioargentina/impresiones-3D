@@ -5,23 +5,26 @@ import "@fontsource/sora/600.css";
 import "@fontsource/sora/700.css";
 import "@fontsource/jetbrains-mono/400.css";
 import { SEGMENTOS } from "@/data/catalogo";
-import { NEGOCIO } from "@/config";
+import { NEGOCIO, linkWhatsApp, redesActivas } from "@/config";
+import { BotonWhatsApp } from "@/components/BotonWhatsApp";
+import { ICONO_RED, IconoWhatsApp } from "@/components/IconosRedes";
 import "./globals.css";
 
 export const metadata: Metadata = {
   title: { default: NEGOCIO.nombre, template: `%s · ${NEGOCIO.nombre}` },
-  description: "Piezas impresas en 3D para jardín, decoración, iluminación y hogar. Hechas a pedido en Argentina.",
+  description: "Productos impresos en 3D para jardín, decoración, iluminación y hogar. Hechos a pedido en Argentina.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  const redes = redesActivas();
   return (
     <html lang="es-AR">
       <body className="min-h-dvh antialiased">
         <header className="border-b border-linea">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-4">
-            <Link href="/" className="flex items-baseline gap-2">
-              <span className="font-display text-xl font-bold tracking-tight">EyP</span>
-              <span className="text-sm text-tenue">Impresiones 3D</span>
+            <Link href="/" className="flex items-center gap-2" aria-label={`${NEGOCIO.nombre}, ir al inicio`}>
+              <span className="font-display text-xl font-bold tracking-tight">El Cosito</span>
+              <span className="rounded-md bg-acento px-1.5 py-0.5 font-display text-sm font-bold text-fondo">3D</span>
             </Link>
             <nav aria-label="Segmentos" className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
               {SEGMENTOS.map((s) => (
@@ -32,13 +35,42 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             </nav>
           </div>
         </header>
+
         {children}
-        <footer className="border-t border-linea">
-          <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-2 px-4 py-8 text-sm text-tenue">
-            <span>{NEGOCIO.nombre} · Piezas impresas capa por capa</span>
-            <span>Catálogo en desarrollo · datos de ejemplo</span>
+
+        <footer id="contacto" className="border-t border-linea">
+          <div className="mx-auto grid max-w-6xl gap-6 px-4 pb-28 pt-10 sm:grid-cols-2">
+            <div>
+              <p className="font-display text-lg font-bold">{NEGOCIO.nombre}</p>
+              <p className="mt-1 max-w-prose text-sm text-tenue">
+                Productos impresos en 3D, capa por capa. Consultanos por colores, medidas o diseños a pedido.
+              </p>
+            </div>
+            <div className="flex flex-col gap-2 sm:items-end">
+              <p className="etiqueta text-tenue">Contacto</p>
+              <a
+                href={linkWhatsApp(`Hola ${NEGOCIO.nombre}! Quería hacer una consulta.`)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 hover:text-acento"
+              >
+                <IconoWhatsApp className="h-5 w-5" />
+                <span className="tabular-nums">{NEGOCIO.telefonoVisible}</span>
+              </a>
+              {redes.map((r) => {
+                const I = ICONO_RED[r.id];
+                return (
+                  <a key={r.id} href={r.url} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-acento">
+                    <I className="h-5 w-5" />
+                    <span>{r.usuario}</span>
+                  </a>
+                );
+              })}
+            </div>
           </div>
         </footer>
+
+        <BotonWhatsApp />
       </body>
     </html>
   );
