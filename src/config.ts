@@ -13,7 +13,7 @@ export const NEGOCIO = {
    * Usuarios de redes sociales, sin la @. Las que queden vacías no se muestran.
    */
   redes: {
-    instagram: "",
+    instagram: "_eyp_impresiones3d",
     facebook: "",
     tiktok: "",
   },
