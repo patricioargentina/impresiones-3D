@@ -1,40 +1,39 @@
 @import "tailwindcss";
 
-/* Paleta: neutros cálidos de taller, con un verde de filamento como acento.
-   Cada segmento tiene su propio color de filamento (ver src/data/catalogo.ts). */
+/* Paleta de El Cosito 3D:
+   - naranja filamento como color de marca (logo y botones)
+   - grafito para textos, como el metal de la impresora
+   - verde solo para "disponible"; azul pizarra para "a pedido"
+   Cada segmento tiene además su propio color (ver src/data/catalogo.ts). */
 :root {
-  --fondo: #f6f5f1;
+  --fondo: #f7f5f2;
   --superficie: #ffffff;
-  --texto: #1d1f1c;
-  --tenue: #63675f;
-  --linea: #e0ddd4;
-  --acento: #3f6f34;
-  --acento-suave: #e4eedd;
-  --aviso: #94591f;
-  --aviso-suave: #f6e9d8;
-  --logo-claro: #8cc47a;
-  --logo-medio: #3f6f34;
-  --logo-oscuro: #2b4f24;
-  --logo-linea: #f6f5f1;
-  --logo-ojo: #f6f5f1;
+  --texto: #1f2226;
+  --tenue: #5f646b;
+  --linea: #e4e0da;
+  --acento: #c4500f;
+  --acento-suave: #fbe7da;
+  --filamento: #ec6a1f;
+  --ok: #2f6b3a;
+  --ok-suave: #e2efe2;
+  --aviso: #3d5a80;
+  --aviso-suave: #e4eaf3;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --fondo: #141513;
-    --superficie: #1c1e1b;
-    --texto: #ecebe6;
-    --tenue: #a2a69c;
-    --linea: #30332e;
-    --acento: #8cc47a;
-    --acento-suave: #24331f;
-    --aviso: #e6ad6e;
-    --aviso-suave: #3a2a19;
-    --logo-claro: #b5e0a5;
-    --logo-medio: #6fae5c;
-    --logo-oscuro: #4a8a3c;
-    --logo-linea: #141513;
-    --logo-ojo: #141513;
+    --fondo: #131416;
+    --superficie: #1b1d20;
+    --texto: #eceae6;
+    --tenue: #a3a6ab;
+    --linea: #2e3135;
+    --acento: #ff8f52;
+    --acento-suave: #3a2416;
+    --filamento: #ff8f52;
+    --ok: #86c98f;
+    --ok-suave: #1f3323;
+    --aviso: #9bb7df;
+    --aviso-suave: #1f2a3a;
     color-scheme: dark;
   }
 }
@@ -47,11 +46,15 @@
   --color-linea: var(--linea);
   --color-acento: var(--acento);
   --color-acento-suave: var(--acento-suave);
+  --color-filamento: var(--filamento);
+  --color-ok: var(--ok);
+  --color-ok-suave: var(--ok-suave);
   --color-aviso: var(--aviso);
   --color-aviso-suave: var(--aviso-suave);
   --font-sans: "Inter Variable", system-ui, sans-serif;
   --font-display: "Sora", "Inter Variable", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-script: "Pacifico", "Brush Script MT", cursive;
 }
 
 body {

@@ -4,6 +4,7 @@ import "@fontsource-variable/inter";
 import "@fontsource/sora/600.css";
 import "@fontsource/sora/700.css";
 import "@fontsource/jetbrains-mono/400.css";
+import "@fontsource/pacifico/400.css";
 import { SEGMENTOS } from "@/data/catalogo";
 import { NEGOCIO, linkWhatsApp, redesActivas } from "@/config";
 import { BotonWhatsApp } from "@/components/BotonWhatsApp";
