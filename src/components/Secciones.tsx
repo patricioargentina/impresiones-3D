@@ -1,5 +1,5 @@
 import { NEGOCIO, linkWhatsApp, redesActivas } from "@/config";
-import { PASOS_A_MEDIDA, PREGUNTAS, TRABAJOS } from "@/data/sitio";
+import { MEDIOS_PAGO, PASOS_A_MEDIDA, PREGUNTAS, TRABAJOS } from "@/data/sitio";
 import { ICONO_RED, IconoWhatsApp } from "./IconosRedes";
 
 function Titulo({ etiqueta, children }: { etiqueta: string; children: React.ReactNode }) {
@@ -129,6 +129,18 @@ export function Contacto() {
             </a>
           );
         })}
+      </div>
+
+      <div className="mt-10">
+        <h3 className="etiqueta text-tenue">Medios de pago</h3>
+        <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+          {MEDIOS_PAGO.map((m) => (
+            <li key={m.nombre} className="rounded-xl border border-linea bg-superficie px-4 py-3">
+              <span className="block font-semibold">{m.nombre}</span>
+              <span className="block text-sm text-tenue">{m.detalle}</span>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

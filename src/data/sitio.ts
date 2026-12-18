@@ -37,7 +37,8 @@ export const PREGUNTAS = [
   },
   {
     pregunta: "¿Cómo se paga?",
-    respuesta: "Al confirmar el pedido te pasamos las formas de pago disponibles por WhatsApp.",
+    respuesta:
+      "Aceptamos efectivo, transferencia bancaria, Mercado Pago, MODO, billeteras virtuales y tarjetas de débito y crédito. Al confirmar el pedido te pasamos los datos para pagar.",
   },
   {
     pregunta: "¿Qué materiales usan?",
@@ -49,6 +50,19 @@ export const PREGUNTAS = [
     respuesta:
       "Sí. Cada producto muestra los colores disponibles. Si buscás otro, consultanos y vemos si lo conseguimos.",
   },
+];
+
+/**
+ * Medios de pago que se muestran en la página.
+ * MAQUETA: son los más usados en Argentina. Borrá o agregá según lo que acepte el negocio.
+ */
+export const MEDIOS_PAGO = [
+  { nombre: "Efectivo", detalle: "Al retirar o al recibir" },
+  { nombre: "Transferencia", detalle: "CBU o alias" },
+  { nombre: "Mercado Pago", detalle: "Link de pago o QR" },
+  { nombre: "MODO", detalle: "Desde la app de tu banco" },
+  { nombre: "Billeteras virtuales", detalle: "Ualá, Naranja X y otras" },
+  { nombre: "Débito y crédito", detalle: "Consultá cuotas" },
 ];
 
 /**
