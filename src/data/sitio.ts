@@ -58,7 +58,7 @@ export const PREGUNTAS = [
  */
 export const MEDIOS_PAGO = [
   { nombre: "Efectivo", detalle: "Al retirar o al recibir" },
-  { nombre: "Transferencia", detalle: "CBU o alias" },
+  { nombre: "Transferencia", detalle: "Alias en Naranja X" },
   { nombre: "Mercado Pago", detalle: "Link de pago o QR" },
   { nombre: "MODO", detalle: "Desde la app de tu banco" },
   { nombre: "Billeteras virtuales", detalle: "Ualá, Naranja X y otras" },

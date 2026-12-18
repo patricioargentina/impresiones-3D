@@ -17,6 +17,11 @@ export const NEGOCIO = {
     facebook: "",
     tiktok: "",
   },
+  /** Datos para transferencias (el alias no es secreto: solo sirve para recibir plata). Vacío = no se muestra. */
+  transferencia: {
+    alias: "ELCOSITOIMPRESIONES",
+    entidad: "Naranja X",
+  },
 };
 
 export function linkWhatsApp(mensaje: string) {

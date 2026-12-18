@@ -1,6 +1,7 @@
 import { NEGOCIO, linkWhatsApp, redesActivas } from "@/config";
 import { MEDIOS_PAGO, PASOS_A_MEDIDA, PREGUNTAS, TRABAJOS } from "@/data/sitio";
 import { ICONO_RED, IconoWhatsApp } from "./IconosRedes";
+import { CopiarTexto } from "./CopiarTexto";
 
 function Titulo({ etiqueta, children }: { etiqueta: string; children: React.ReactNode }) {
   return (
@@ -141,6 +142,17 @@ export function Contacto() {
             </li>
           ))}
         </ul>
+        {NEGOCIO.transferencia.alias && (
+          <div className="mt-3 flex flex-col gap-3 rounded-xl border border-linea bg-superficie px-4 py-4 sm:flex-row sm:items-center sm:justify-between">
+            <div className="min-w-0">
+              <span className="block text-sm text-tenue">Para transferir ({NEGOCIO.transferencia.entidad})</span>
+              <span className="block break-all font-mono text-lg font-semibold tracking-wide">
+                {NEGOCIO.transferencia.alias}
+              </span>
+            </div>
+            <CopiarTexto texto={NEGOCIO.transferencia.alias} etiqueta="Copiar alias" />
+          </div>
+        )}
       </div>
     </section>
   );

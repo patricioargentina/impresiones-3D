@@ -59,6 +59,9 @@ Para una categoría nueva hay que sumar su id al tipo `SegmentoId` y un objeto a
 - WhatsApp: formato `549` + característica + número, sin espacios ni `+` ni el 15 (`385 572-0545` → `5493855720545`). Actualizá también `telefonoVisible`.
 - Redes: solo el usuario, sin `@` ni link. De un link como `instagram.com/usuario?utm_source=...` quedate con `usuario`. Las vacías no se muestran.
 
+### Alias / CBU para transferir
+`NEGOCIO.transferencia` en `src/config.ts` (alias y entidad). Se muestra con botón "Copiar alias" en Contacto. El alias y el CBU no son secretos; claves de Mercado Pago u otras credenciales **nunca** van en el código ni en el chat.
+
 ### Medios de pago, preguntas frecuentes, pasos "A medida" (`src/data/sitio.ts`)
 Los medios de pago son una maqueta: borrá los que el dueño no use. Si cambian, actualizá también la respuesta de "¿Cómo se paga?" en `PREGUNTAS` para que diga lo mismo.
 
