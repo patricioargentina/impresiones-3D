@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import "@fontsource-variable/inter";
 import "@fontsource/sora/600.css";
@@ -11,6 +11,8 @@ import { BotonWhatsApp } from "@/components/BotonWhatsApp";
 import { Logo, BoquillaIcono } from "@/components/Logo";
 import { ICONO_RED, IconoWhatsApp } from "@/components/IconosRedes";
 import "./globals.css";
+
+export const viewport: Viewport = { colorScheme: "only light", themeColor: "#f7f5f2" };
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://elcosito3d-sapt.vercel.app"),

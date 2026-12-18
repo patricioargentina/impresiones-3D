@@ -18,7 +18,7 @@
   --ok-suave: #e2efe2;
   --aviso: #3d5a80;
   --aviso-suave: #e4eaf3;
-  color-scheme: light;
+  color-scheme: only light;
 }
 
 /* Siempre en modo claro: las fotos de productos tienen fondo claro y en oscuro se pierden. */
