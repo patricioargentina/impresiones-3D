@@ -2,6 +2,7 @@ import Link from "next/link";
 import { PRODUCTOS, SEGMENTOS } from "@/data/catalogo";
 import { Catalogo } from "@/components/Catalogo";
 import { Icono } from "@/components/Icono";
+import { Contacto, Galeria, PedidoAMedida, PreguntasFrecuentes } from "@/components/Secciones";
 
 export default function Inicio() {
   return (
@@ -40,6 +41,10 @@ export default function Inicio() {
       </section>
 
       <Catalogo />
+      <PedidoAMedida />
+      <Galeria />
+      <PreguntasFrecuentes />
+      <Contacto />
     </main>
   );
 }

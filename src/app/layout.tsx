@@ -27,19 +27,21 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <Link href="/" className="flex items-center gap-2" aria-label={`${NEGOCIO.nombre}, ir al inicio`}>
               <Logo />
             </Link>
-            <nav aria-label="Segmentos" className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
+            <nav aria-label="Secciones" className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
               {SEGMENTOS.map((s) => (
                 <Link key={s.id} href={`/segmento/${s.id}`} className="text-tenue hover:text-texto">
                   {s.nombre}
                 </Link>
               ))}
+              <Link href="/#a-medida" className="font-semibold text-acento hover:underline">A medida</Link>
+              <Link href="/#contacto" className="font-semibold text-acento hover:underline">Contacto</Link>
             </nav>
           </div>
         </header>
 
         {children}
 
-        <footer id="contacto" className="border-t border-linea">
+        <footer className="border-t border-linea">
           <div className="mx-auto grid max-w-6xl gap-6 px-4 pb-28 pt-10 sm:grid-cols-2">
             <div>
               <p className="flex items-center gap-2 font-display text-lg font-bold">
@@ -47,11 +49,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                 {NEGOCIO.nombre}
               </p>
               <p className="mt-1 max-w-prose text-sm text-tenue">
-                Productos impresos en 3D, capa por capa. Consultanos por colores, medidas o diseños a pedido.
+                Impresión 3D a pedido y a medida. Consultanos por colores, medidas o diseños propios.
               </p>
             </div>
             <div className="flex flex-col gap-2 sm:items-end">
-              <p className="etiqueta text-tenue">Contacto</p>
+              <p className="etiqueta text-tenue">Seguinos</p>
               <a
                 href={linkWhatsApp(`Hola ${NEGOCIO.nombre}! Quería hacer una consulta.`)}
                 target="_blank"
