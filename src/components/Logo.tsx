@@ -20,15 +20,15 @@ export function BoquillaIcono({ className }: { className?: string }) {
 export function Logo() {
   return (
     <span className="relative flex items-start" style={{ height: 52 }}>
-      <svg viewBox="0 0 38 52" width="38" height="52" className="shrink-0" aria-hidden="true">
+      <svg viewBox="0 0 46 52" width="46" height="52" className="shrink-0 overflow-visible" aria-hidden="true">
         <path d="M10 3h11M10 6.5h11" stroke="var(--texto)" strokeWidth="1.8" strokeLinecap="round" />
         <rect x="5" y="9.5" width="21" height="10" rx="2.5" fill="var(--texto)" />
         <path d="M10.5 19.5h10l-3.6 6.5h-2.8Z" fill="var(--texto)" />
-        {/* El hilo sale de la punta, baja y entra en la primera letra */}
-        <path d="M15.5 26c0 10 4 16 22.5 16.5" fill="none" stroke="var(--filamento)" strokeWidth="3.4" strokeLinecap="round" />
+        {/* El hilo sale de la punta, baja y entra en la "E" sin cortarse */}
+        <path d="M15.5 26C15.5 37.5 20.5 42.5 29 42.5C35 42.5 38 40 41.5 38.3" fill="none" stroke="var(--filamento)" strokeWidth="3.4" strokeLinecap="round" />
       </svg>
       <span
-        className="-ml-2 whitespace-nowrap font-script text-[30px] leading-none text-filamento"
+        className="-ml-4 whitespace-nowrap font-script text-[30px] leading-none text-filamento"
         style={{ paddingTop: 12 }}
       >
         El Cosito 3D
