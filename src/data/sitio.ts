@@ -71,3 +71,16 @@ export const MEDIOS_PAGO = [
  * { foto: "/trabajos/maceta-cliente.jpg", titulo: "Macetas para un vivero" },
  */
 export const TRABAJOS: { foto: string; titulo: string }[] = [];
+
+/**
+ * Aviso de temporada (arriba de las categorías). Para sacarlo, poné activo: false.
+ */
+export const AVISO_TEMPORADA = {
+  activo: true,
+  titulo: "Regalos para estas fiestas",
+  texto:
+    "Llaveros con nombre, figuras, lámparas o una pieza a medida: un regalo que no se consigue en ningún otro lado. Pedí con tiempo, cada pieza se imprime para vos.",
+  boton: "Ver regalos personalizados",
+  enlace: "/segmento/personalizados",
+  mensajeWhatsApp: "¡Hola! Quiero consultar por un regalo para las fiestas.",
+};

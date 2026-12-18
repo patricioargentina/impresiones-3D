@@ -62,6 +62,12 @@ Para una categoría nueva hay que sumar su id al tipo `SegmentoId` y un objeto a
 ### Medios de pago, preguntas frecuentes, pasos "A medida" (`src/data/sitio.ts`)
 Los medios de pago son una maqueta: borrá los que el dueño no use. Si cambian, actualizá también la respuesta de "¿Cómo se paga?" en `PREGUNTAS` para que diga lo mismo.
 
+### Aviso de temporada (fiestas, Día de la Madre, etc.)
+`AVISO_TEMPORADA` en `src/data/sitio.ts`: cambiá título, texto, botón y enlace. Para sacarlo, `activo: false`. Pasadas las fiestas, recordale al dueño que se puede sacar o cambiar.
+
+### Imagen para compartir el link
+`src/app/opengraph-image.png` (1200 × 630) es la vista previa que muestran WhatsApp, Instagram y Facebook al pegar el link. Si cambian el logo o las fotos, conviene rehacerla.
+
 ### Fotos
 - **Trabajos realizados**: guardá la foto en `public/trabajos/` con nombre simple (`maceta-vivero.jpg`) y sumá `{ foto: "/trabajos/maceta-vivero.jpg", titulo: "..." }` a `TRABAJOS`.
 - **Fotos de productos**: guardá la foto en `public/productos/` con el slug como nombre (`maceta-espiral.jpg`) y poné `foto: "/productos/maceta-espiral.jpg"` en el producto. Sin `foto`, la tarjeta muestra el ícono. Las fotos actuales son **renders 3D de ejemplo**: cuando el dueño mande la real, reemplazá el archivo.

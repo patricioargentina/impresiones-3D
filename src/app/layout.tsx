@@ -13,8 +13,10 @@ import { ICONO_RED, IconoWhatsApp } from "@/components/IconosRedes";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://elcosito3d-sapt.vercel.app"),
   title: { default: NEGOCIO.nombre, template: `%s · ${NEGOCIO.nombre}` },
   description: "Impresión 3D a pedido y a medida: objetos para la casa, el jardín, el trabajo o para regalar. Hecho en Argentina.",
+  openGraph: { siteName: NEGOCIO.nombre, locale: "es_AR", type: "website" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

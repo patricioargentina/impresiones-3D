@@ -2,6 +2,7 @@ import Link from "next/link";
 import { PRODUCTOS, SEGMENTOS } from "@/data/catalogo";
 import { Catalogo } from "@/components/Catalogo";
 import { Icono } from "@/components/Icono";
+import { AvisoTemporada } from "@/components/AvisoTemporada";
 import { Contacto, Galeria, PedidoAMedida, PreguntasFrecuentes } from "@/components/Secciones";
 
 export default function Inicio() {
@@ -19,6 +20,8 @@ export default function Inicio() {
           medida: la diseñamos y la imprimimos en el color y el material que necesites.
         </p>
       </section>
+
+      <AvisoTemporada />
 
       <section aria-label="Segmentos" className="grid grid-cols-2 gap-3 pb-10 sm:grid-cols-[repeat(auto-fit,minmax(180px,1fr))] [&>*:last-child]:col-span-2 sm:[&>*:last-child]:col-span-1">
         {SEGMENTOS.map((s) => {
