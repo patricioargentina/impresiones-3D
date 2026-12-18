@@ -14,7 +14,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: { default: NEGOCIO.nombre, template: `%s · ${NEGOCIO.nombre}` },
-  description: "Productos impresos en 3D para jardín, decoración, iluminación y hogar. Hechos a pedido en Argentina.",
+  description: "Impresión 3D a pedido y a medida: objetos para la casa, el jardín, el trabajo o para regalar. Hecho en Argentina.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

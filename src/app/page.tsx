@@ -8,14 +8,14 @@ export default function Inicio() {
     <main className="mx-auto max-w-6xl px-4">
       <section className="grid gap-6 py-10 md:grid-cols-[1.2fr_1fr] md:items-end md:py-14">
         <div>
-          <p className="etiqueta text-acento">Impresión 3D a pedido</p>
+          <p className="etiqueta text-acento">Impresión 3D a pedido y a medida</p>
           <h1 className="mt-2 font-display text-4xl font-bold leading-tight tracking-tight md:text-5xl">
-            Piezas para tu jardín y tu casa, impresas capa por capa
+            Lo que imagines, lo imprimimos en 3D
           </h1>
         </div>
         <p className="max-w-prose text-tenue md:pb-1.5">
-          Macetas, lámparas, objetos de decoración y regalos personalizados. Elegí el color y el material;
-          lo que no está en stock lo imprimimos para vos.
+          Objetos para la casa, el jardín, el trabajo o para regalar. Elegí del catálogo o pedinos una pieza a
+          medida: la diseñamos y la imprimimos en el color y el material que necesites.
         </p>
       </section>
 
