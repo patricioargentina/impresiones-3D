@@ -3,13 +3,13 @@ import { segmentoPorId, type Producto } from "@/data/catalogo";
 import { Icono } from "./Icono";
 
 /**
- * Imagen del producto. Si tiene foto (public/productos/), la muestra;
+ * Imagen del producto. Si tiene foto (public/fotos/), la muestra;
  * si no, un fondo con líneas de capa (como una pieza impresa) y un ícono.
  */
 export function ProductoArte({ producto, grande = false }: { producto: Producto; grande?: boolean }) {
   if (producto.foto) {
     return (
-      <div className="relative aspect-[4/3] w-full max-w-full overflow-hidden bg-[#efeae3]">
+      <div className="relative aspect-[4/3] w-full max-w-full overflow-hidden bg-[#2f3237]">
         <Image
           src={producto.foto}
           alt={producto.nombre}

@@ -15,14 +15,14 @@ usá la skill `catalogo` (`.claude/skills/catalogo/SKILL.md`).
 - WhatsApp: 385 572-0545 (`5493855720545`)
 - Instagram: @elcositoimpresiones3d
 - Medios de pago y respuestas de envíos: **maqueta**, el dueño todavía no confirmó los reales.
-- Los 23 productos son **de ejemplo**: el dueño todavía no pasó los suyos. Sus fotos (`public/productos/`) son renders 3D de ejemplo, no fotos reales.
+- Los 23 productos son **de ejemplo**: el dueño todavía no pasó los suyos. Sus fotos (`public/fotos/`) son renders 3D de ejemplo, no fotos reales.
 
 ## Proyecto
 
 - Next.js 15 (App Router) + Tailwind 4 + TypeScript. Página 100 % estática, sin base de datos.
 - Datos: `src/data/catalogo.ts` (productos), `src/data/sitio.ts` (secciones), `src/config.ts` (contacto).
 - Fuentes desde npm (`@fontsource/*`), no desde Google Fonts: el entorno de build no siempre llega a Google.
-- Colores: tokens en `src/app/globals.css` (naranja filamento, grafito; verde = listo para entregar, azul = a pedido). Siempre en modo claro (se sacó el oscuro porque las fotos se perdían).
+- Colores: tokens en `src/app/globals.css` (naranja filamento, grafito; verde = listo para entregar, azul = a pedido). Siempre en modo oscuro, a pedido del dueño (las fotos de productos tienen fondo grafito `#2f3237`).
 - Logo: boquilla + hilo que escribe "El Cosito 3D" en Pacifico (`src/components/Logo.tsx`). Ícono de perfil y pestaña: "C" con "3D" (`logo/`, `src/app/icon.png`).
 
 ## Comandos

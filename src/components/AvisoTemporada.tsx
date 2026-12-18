@@ -18,7 +18,7 @@ export function AvisoTemporada() {
       <div className="flex flex-col gap-2 sm:shrink-0 sm:items-end">
         <Link
           href={A.enlace}
-          className="rounded-lg bg-acento px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:opacity-90"
+          className="rounded-lg bg-acento px-4 py-2.5 text-center text-sm font-semibold text-fondo transition hover:opacity-90"
         >
           {A.boton}
         </Link>

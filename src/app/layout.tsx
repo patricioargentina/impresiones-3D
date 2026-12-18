@@ -12,7 +12,7 @@ import { Logo, BoquillaIcono } from "@/components/Logo";
 import { ICONO_RED, IconoWhatsApp } from "@/components/IconosRedes";
 import "./globals.css";
 
-export const viewport: Viewport = { colorScheme: "only light", themeColor: "#f7f5f2" };
+export const viewport: Viewport = { colorScheme: "dark", themeColor: "#131416" };
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://elcosito3d-sapt.vercel.app"),
