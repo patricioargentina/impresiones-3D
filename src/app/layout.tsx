@@ -7,7 +7,7 @@ import "@fontsource/jetbrains-mono/400.css";
 import { SEGMENTOS } from "@/data/catalogo";
 import { NEGOCIO, linkWhatsApp, redesActivas } from "@/config";
 import { BotonWhatsApp } from "@/components/BotonWhatsApp";
-import { Logo, LogoIcono } from "@/components/Logo";
+import { Logo, BoquillaIcono } from "@/components/Logo";
 import { ICONO_RED, IconoWhatsApp } from "@/components/IconosRedes";
 import "./globals.css";
 
@@ -42,7 +42,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <div className="mx-auto grid max-w-6xl gap-6 px-4 pb-28 pt-10 sm:grid-cols-2">
             <div>
               <p className="flex items-center gap-2 font-display text-lg font-bold">
-                <LogoIcono className="h-7 w-7" />
+                <BoquillaIcono className="h-7 w-7" />
                 {NEGOCIO.nombre}
               </p>
               <p className="mt-1 max-w-prose text-sm text-tenue">
