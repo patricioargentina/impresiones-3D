@@ -21,6 +21,7 @@ export const NEGOCIO = {
   transferencia: {
     alias: "ELCOSITOIMPRESIONES",
     entidad: "Naranja X",
+    titular: "Coronel Castellani Patricio Hernan",
   },
 };
 

@@ -149,6 +149,9 @@ export function Contacto() {
               <span className="block break-all font-mono text-lg font-semibold tracking-wide">
                 {NEGOCIO.transferencia.alias}
               </span>
+              {NEGOCIO.transferencia.titular && (
+                <span className="mt-1 block text-sm text-tenue">Titular: {NEGOCIO.transferencia.titular}</span>
+              )}
             </div>
             <CopiarTexto texto={NEGOCIO.transferencia.alias} etiqueta="Copiar alias" />
           </div>
